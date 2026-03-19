@@ -1,10 +1,17 @@
+import { Suspense } from 'react';
 import './App.css'
+import Countries from './components/countries/Countries';
+
+const AllCountries = fetch('https://openapi.programming-hero.com/api/all')
+.then(rspns => rspns.json());
 
 function App() {
 
   return (
     <>
-      <h1>React world on the go......</h1>
+      <Suspense fallback = {<p>data loading.........</p>}>
+        <Countries AllCountries={AllCountries}></Countries>
+      </Suspense>
     </>
   )
 }

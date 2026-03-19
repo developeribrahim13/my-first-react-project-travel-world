@@ -1,0 +1,39 @@
+.cntry{
+    border: 2px solid gray;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    padding: 5px 0;
+}
+
+.cntry img {
+    width: 280px;
+    height: 140px;
+    object-fit: cover; 
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.cntry button {
+    margin-top: 15px;
+    cursor: pointer;
+    padding: 8px 16px;
+    border-radius: 5px;
+    background-color: lightgray;
+}
+
+.cntry h3, .cntry h5, .cntry h6, .cntry p {
+    margin: 2px 0; 
+}
+
+.cntry hr {
+    width: 80%;
+    margin: 10px 0; 
+}
+
+.bg{
+    background-color: lightgreen;
+    border: green 3px solid;
+}
